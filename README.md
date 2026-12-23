@@ -10,7 +10,7 @@ Three pretrained CNNs are compared as frozen feature extractors on a four-class 
 
 ## Results
 
-All numbers come from the executed [notebook](notebooks/alzheimer_mri_transfer_learning.ipynb) (Colab T4, seed 42, 744 test images).
+All numbers come from the executed [notebook](notebooks/alzheimer_mri_transfer_learning.ipynb) (Colab T4, seed 42, 744 test images). The write-up is in [docs/paper.pdf](docs/paper.pdf).
 
 **Frozen backbone, new head only (10 epochs)**
 
