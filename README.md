@@ -1,5 +1,7 @@
 # Alzheimer MRI Staging with Transfer Learning and Grad-CAM
 
+[![tests](https://github.com/ahmed-shaaban0/alzheimer-mri-transfer-learning/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed-shaaban0/alzheimer-mri-transfer-learning/actions/workflows/tests.yml)
+
 How far do ImageNet features carry over to brain MRI, and what changes inside the network when you fine-tune it?
 
 Three pretrained CNNs are compared as frozen feature extractors on a four-class dementia dataset. The best one is then fine-tuned in two stages and inspected with a from-scratch Grad-CAM.
